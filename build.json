@@ -1,0 +1,153 @@
+{
+  "title": "Trap Infiltrator | SSF companion",
+  "revision": 3,
+  "notice": "GitHub guide connected • Build remains provisional",
+  "milestones": [
+    {
+      "title": "Levels 1–5 | Shadow start",
+      "skills": [
+        "Viper Strike: provisional starting attack.",
+        "Use available early damage supports; exact links pending."
+      ],
+      "stats": [
+        "Weapon damage for starting attack",
+        "Life and required attributes",
+        "Movement speed when available"
+      ],
+      "passives": [
+        "Exact starting nodes pending. Do not allocate from this schematic alone."
+      ],
+      "gear": [
+        "Use a compatible weapon with higher damage.",
+        "Keep usable defensive gear; do not spend scarce currency on speculative links."
+      ],
+      "route": [
+        "Shadow start",
+        "Early damage",
+        "Trap transition"
+      ]
+    },
+    {
+      "title": "Level 6+ | First traps",
+      "skills": [
+        "Try Concussive Trap when available.",
+        "Add Freezing Trap when available; retain Viper Strike until traps work reliably."
+      ],
+      "stats": [
+        "Relevant trap damage modifiers (verify tags)",
+        "Life and resistances",
+        "Cooldown sustain if applicable"
+      ],
+      "passives": [
+        "Confirm trap-compatible nodes before spending points."
+      ],
+      "gear": [
+        "Keep the previous weapon setup until trap requirements are met.",
+        "Use available gems rather than forcing a transition."
+      ],
+      "route": [
+        "Early damage",
+        "Trap scaling",
+        "Survival"
+      ]
+    },
+    {
+      "title": "Act 2 | Elemental trap setup",
+      "skills": [
+        "Continue Freezing / Concussive Trap.",
+        "Candidate additions: Second Wind, Freezing Mark and Frost Bomb; verify compatibility and unlocks."
+      ],
+      "stats": [
+        "Reliable damage and cooldown sustain",
+        "Life and elemental resistances",
+        "Attributes for gems"
+      ],
+      "passives": [
+        "Exact path and first ascendancy timing pending.",
+        "Expert Planning is the provisional first ascendancy preference; Dart Trap is an alternative."
+      ],
+      "gear": [
+        "Prioritize resistance gaps and life.",
+        "Keep existing supports if candidate gems are unavailable."
+      ],
+      "route": [
+        "Trap scaling",
+        "Survival",
+        "Ascendancy"
+      ]
+    },
+    {
+      "title": "Act 3 to level 51 | Stabilize",
+      "skills": [
+        "Continue the elemental trap setup.",
+        "Test additional traps and Detonate only when available and compatible."
+      ],
+      "stats": [
+        "Reliable single-target damage",
+        "Life and resistances",
+        "Cooldown sustain"
+      ],
+      "passives": [
+        "Exact mid-campaign route pending."
+      ],
+      "gear": [
+        "Upgrade weak defensive slots.",
+        "Do not discard working elemental setup before physical transition is ready."
+      ],
+      "route": [
+        "Trap scaling",
+        "Defense",
+        "Transition prep"
+      ]
+    },
+    {
+      "title": "Level 52+ | Candidate physical transition",
+      "skills": [
+        "Test Cluster Trap for single target when unlocked.",
+        "Candidate physical Impale setup with Electrocution traps; confirm final mechanics before switching.",
+        "Keep elemental traps if the new setup underperforms."
+      ],
+      "stats": [
+        "Physical / Impale scaling only after confirming skill mechanics",
+        "Life and resistances",
+        "Sustainable trap rotation"
+      ],
+      "passives": [
+        "Physical route and respec requirements pending."
+      ],
+      "gear": [
+        "Save resources for verified transition gear.",
+        "Compare boss damage before committing to a respec."
+      ],
+      "route": [
+        "Transition prep",
+        "Physical traps",
+        "Defense"
+      ]
+    },
+    {
+      "title": "Early maps | Validate setup",
+      "skills": [
+        "Candidate Void Trap and curse integration; exact links pending.",
+        "Retain proven campaign setup until upgrades are tested."
+      ],
+      "stats": [
+        "Survivability and resistance gaps",
+        "Sustained boss damage",
+        "Clear speed and cooldown sustain"
+      ],
+      "passives": [
+        "Endgame passive route pending."
+      ],
+      "gear": [
+        "Prioritize reliable upgrades from SSF drops.",
+        "Avoid gear-dependent transitions without required items."
+      ],
+      "route": [
+        "Campaign setup",
+        "Map defenses",
+        "Endgame scaling"
+      ]
+    }
+  ]
+}
