@@ -1,5 +1,7 @@
 {
   "schema_version": 1,
-  "version": "0.9.0",
-  "notes": "Bootstrap baseline. Future versions include path client/releases/vX.Y.Z.py and SHA-256. Download is staged; user chooses restart."
+  "version": "0.9.1",
+  "path": "client/releases/v0.9.1.py",
+  "sha256": "f4bf8e0ee0042baa22bbb19e1f7c7d51e0de724a0533d789f44c4bba9e3c2ca9",
+  "notes": "One companion restart enables live UI sections and windows; guide and core update mechanisms retained. Requires portable 0.9.0 baseline."
 }
