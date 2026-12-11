@@ -1,7 +1,7 @@
 {
   "title": "Trap Infiltrator | SSF companion",
-  "revision": 7,
-  "notice": "Passive-tree image test • Smaller legacy 0.5.1 sample • No validated build route",
+  "revision": 8,
+  "notice": "Revision 8 • SSF weapon checks added • Build and legacy tree test remain provisional",
   "milestones": [
     {
       "title": "Levels 1–5 | Shadow start",
@@ -19,7 +19,9 @@
       ],
       "gear": [
         "Use a compatible weapon with higher damage.",
-        "Keep usable defensive gear; do not spend scarce currency on speculative links."
+        "Keep usable defensive gear; do not spend scarce currency on speculative links.",
+        "WEAPON CHECK: Red Vale — open every Refined Arms rack; the full set is reported to cover all martial weapon classes. Look for a compatible early dagger, such as Crone Knife (level 5 candidate).",
+        "After Rust King, check town for a usable damage weapon; prefer relevant added damage or increased physical damage for the starting attack. Use cheap Transmutation/Augmentation only if helpful."
       ],
       "route": [
         "Shadow start",
@@ -47,7 +49,9 @@
       ],
       "gear": [
         "Keep the previous weapon setup until trap requirements are met.",
-        "Use available gems rather than forcing a transition."
+        "Use available gems rather than forcing a transition.",
+        "WEAPON CHECK: Around level 10–11, check town for Simple Dagger or another compatible base. Compare actual damage; do not assume attack-weapon modifiers scale traps.",
+        "Ogham Village: collect the Blank Rune and Artificer's Orb by the Smithing Tools if available; save valuable crafting resources for a proven upgrade."
       ],
       "route": [
         "Early damage",
@@ -72,7 +76,9 @@
       ],
       "gear": [
         "Prioritize resistance gaps and life.",
-        "Keep existing supports if candidate gems are unavailable."
+        "Keep existing supports if candidate gems are unavailable.",
+        "WEAPON CHECK: At Act 2 entry, check vendors for a compatible level 16 base, such as Skinning Knife. Recheck after leveling if necessary.",
+        "Before investing Regal, Exalted or other scarce crafting currency, verify which weapon modifiers scale the active trap skills. Keep a working weapon until a replacement improves actual damage."
       ],
       "route": [
         "Trap scaling",
@@ -96,7 +102,8 @@
       ],
       "gear": [
         "Upgrade weak defensive slots.",
-        "Do not discard working elemental setup before physical transition is ready."
+        "Do not discard working elemental setup before physical transition is ready.",
+        "WEAPON CHECK: At each new base tier and before major bosses, inspect eligible bases and vendor stock. Compare trap damage and cooldown performance; prioritize a meaningful upgrade over base level alone."
       ],
       "route": [
         "Trap scaling",
@@ -121,7 +128,8 @@
       ],
       "gear": [
         "Save resources for verified transition gear.",
-        "Compare boss damage before committing to a respec."
+        "Compare boss damage before committing to a respec.",
+        "WEAPON CHECK: For a physical transition, verify the weapon's contribution to Cluster Trap and Impale before crafting. Compare boss performance against the old setup."
       ],
       "route": [
         "Transition prep",
@@ -145,7 +153,8 @@
       ],
       "gear": [
         "Prioritize reliable upgrades from SSF drops.",
-        "Avoid gear-dependent transitions without required items."
+        "Avoid gear-dependent transitions without required items.",
+        "WEAPON CHECK: Target compatible bases and relevant damage modifiers; compare real clear and boss performance before replacing a proven weapon."
       ],
       "route": [
         "Campaign setup",
