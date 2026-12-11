@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "sections": [
+    {
+      "id": "ssf-checklist",
+      "title": "SSF Quick Checklist",
+      "placement": "main",
+      "accent": "#72f2ad",
+      "lines": [
+        "Check your weapon upgrades at the current milestone.",
+        "Keep your resistances and defenses in mind as you replace gear.",
+        "Use Preview to look ahead without changing your saved progress."
+      ],
+      "source": "none"
+    },
+    {
+      "id": "milestone-reference",
+      "title": "Milestone Reference",
+      "placement": "window",
+      "accent": "#ffca62",
+      "lines": [
+        "Gear recommendations for your current or previewed milestone."
+      ],
+      "source": "gear"
+    }
+  ]
+}
