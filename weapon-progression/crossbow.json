@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "game_version": "1.0.0",
+  "status": "prelaunch; confirm drop locations and item data in game",
+  "weapon_type": "crossbow",
+  "class": "Mercenary",
+  "sources": [
+    "https://poe2db.tw/us/Version_1.0.0",
+    "https://pathofmuffins.com/items/class/crossbow",
+    "https://mobalytics.gg/poe-2/guides/campaign-martial-weapon-crafting"
+  ],
+  "milestones": [
+    {
+      "level": 1,
+      "base": "Makeshift Crossbow",
+      "area": "Riverbank",
+      "acquisition": "starter or normal loot",
+      "priority": "Use until an actual damage upgrade drops."
+    },
+    {
+      "level": 5,
+      "base": "Tense Crossbow",
+      "area": "Act 1: Red Vale",
+      "acquisition": "reported guaranteed weapon class across all Refined Arms racks; exact base not independently confirmed",
+      "priority": "Open all racks; check vendor after Rust King; use inexpensive magic crafting on a promising base."
+    },
+    {
+      "level": 10,
+      "base": "Sturdy Crossbow",
+      "area": "Act 1",
+      "acquisition": "vendor or eligible loot; not guaranteed",
+      "priority": "Check town at level 10; compare damage and reload."
+    },
+    {
+      "level": 16,
+      "base": "Varnished Crossbow",
+      "area": "Act 2 entry",
+      "acquisition": "vendor or eligible loot; not guaranteed",
+      "implicit": "Loads an additional bolt (latest 1.0 notes)",
+      "priority": "Primary crafting checkpoint for ammunition builds; invest only in a strong damage roll."
+    },
+    {
+      "level": 20,
+      "base": "Dyad Crossbow",
+      "area": "Act 2 (approximate)",
+      "acquisition": "vendor or eligible loot; not guaranteed",
+      "implicit": "Rain Skills fire an additional Projectile",
+      "priority": "Consider for compatible Rain skills, not a mandatory replacement."
+    },
+    {
+      "level": 26,
+      "base": "Alloy Crossbow",
+      "area": "Act 2 (approximate)",
+      "acquisition": "vendor or eligible loot; not guaranteed",
+      "implicit": "10–15% reduced Movement Speed Penalty from using Skills while moving",
+      "priority": "Compare practical damage and mobility before replacing a crafted weapon."
+    },
+    {
+      "level": 33,
+      "base": "Bombard Crossbow",
+      "area": "Act 3 (approximate)",
+      "acquisition": "vendor or eligible loot; not guaranteed",
+      "implicit": "Grenade skills fire an additional projectile (existing implicit; verify in 1.0)",
+      "priority": "High priority for grenade builds; craft if a genuine improvement."
+    },
+    {
+      "level": 38,
+      "base": "Construct Crossbow",
+      "area": "Act 3 (approximate)",
+      "acquisition": "vendor or eligible loot; not guaranteed",
+      "implicit": "15–25% increased Cooldown Recovery Rate (latest 1.0 notes)",
+      "priority": "Evaluate for cooldown-based builds."
+    }
+  ],
+  "rules": [
+    "Base requirement is not proof of drop availability in a specific zone.",
+    "Check vendors at each new base checkpoint and after leveling if no suitable item is available.",
+    "Compare skill compatibility and actual damage, including reload, extra projectiles, cooldowns and relevant modifiers.",
+    "Use inexpensive crafting early; save scarce currency for durable improvements. Do not replace a strong crafted weapon just because a higher-level base appears."
+  ]
+}
