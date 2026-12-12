@@ -1,14 +1,16 @@
 {
   "title": "Permafrost Witchhunter | SSF companion",
-  "revision": 9,
-  "notice": "Revision 9 • Direct Witchhunter • 1.0 launch-day provisional guide • Corrected crossbow checkpoints • Legacy image is UI test only",
+  "revision": 10,
+  "notice": "Revision 10 • SSF gem cutting priorities corrected • Direct Witchhunter • 1.0 provisional guide • Legacy image is UI test only",
   "milestones": [
     {
       "title": "Act 1 | Levels 1–10 — Mercenary",
       "skills": [
-        "Start with Crossbow Shot / Fragmentation Rounds as available; cut Permafrost Bolts as soon as eligible.",
-        "Freeze with Permafrost, then use Fragmentation Rounds to shatter. Until both are unlocked, use your best available crossbow attack.",
-        "Candidate early supports: Ice Bite I and Elemental Armament I on Permafrost; Elemental Armament I and Concentrated Area on Fragmentation. Verify gem tier and compatibility before cutting."
+        "Start Crossbow Shot / Fragmentation Rounds as available; cut Permafrost Bolts as soon as eligible. Freeze with Permafrost, then shatter with Fragmentation.",
+        "FIRST TIER 1 SUPPORT: Cold Attunement on Permafrost if weapon is primarily physical/cold; if strong fire/lightning rolls, choose Elemental Armament I instead. Cold Attunement penalizes fire/lightning.",
+        "SECOND: Elemental Armament I on Permafrost (if not already fitted). On a mixed-element weapon use Ice Bite I instead of Cold Attunement once freezes are reliable.",
+        "NEXT: Elemental Armament I on Fragmentation when another support is available; prioritize Permafrost first. Concentrated Area is a later candidate for Fragmentation's shatter explosion, not required for starting.",
+        "Do not cut speculative supports just to fill sockets. Check in-game gem compatibility, attribute requirements and tier before cutting. Ice Bite I is optional early, not the first cut."
       ],
       "stats": [
         "Crossbow physical / added cold damage; compare actual skill damage.",
@@ -38,9 +40,10 @@
     {
       "title": "Act 1–2 | Levels 11–21 — Freeze setup",
       "skills": [
-        "Add Frost Bomb and Herald of Ice when eligible; Herald needs sufficient Spirit.",
-        "Permafrost to freeze; Fragmentation to consume freeze for burst; Frost Bomb for tough enemies.",
-        "Share one crossbow across weapon sets if supported: Permafrost on set 1, Fragmentation on set 2. Test reload behavior manually."
+        "Retain Permafrost: Cold Attunement (physical/cold weapon) + Elemental Armament I. Use Ice Bite I instead of Cold Attunement if mixed-element damage makes Attunement worse and freezing is reliable.",
+        "Fragmentation: Elemental Armament I; add Concentrated Area when offered and if the smaller blast radius is acceptable. With scarce supports, prioritize your freeze setup.",
+        "Add Frost Bomb and Herald of Ice when eligible and Spirit permits. Keep utility skills unlinked until main links work.",
+        "Share one crossbow across weapon sets if supported: Permafrost set 1, Fragmentation set 2; test reload behavior manually."
       ],
       "stats": [
         "Weapon damage > rarity; extra ammunition and reload speed.",
@@ -66,9 +69,10 @@
     {
       "title": "Act 2 | Levels 22–32 — Witchhunter",
       "skills": [
-        "Continue Permafrost + Fragmentation + Herald of Ice; upgrade main skill gems when available.",
-        "Add Freezing Mark and Shard Scavenger when eligible; test their interaction before relying on them.",
-        "Use Frost Bomb / Mark as appropriate on bosses, freeze, then fire Fragmentation Rounds; repeat."
+        "Keep the early main links; add Freeze to Permafrost when its support tier and a spare socket are available if bosses take too long to freeze. Ice Bite I is a strong next option once freezes are reliable.",
+        "If you already own Ice Bite I, keep it for later use; do not recut it merely for this revision. Reuse existing supports where legal.",
+        "Fragmentation: Elemental Armament I + Concentrated Area as available; do not buy/cut Double Barrel solely on theory.",
+        "Freezing Mark when eligible; Shard Scavenger only when the required Spirit gem and reservation are available. Frost Bomb / Mark on bosses, freeze, then Fragmentation."
       ],
       "stats": [
         "Cold/physical attack damage, freeze buildup, reload and mana.",
@@ -94,9 +98,11 @@
     {
       "title": "Act 3 | Levels 33–45 — No Mercy",
       "skills": [
-        "Upgrade compatible main supports (Elemental Armament II, Freeze / Ice Bite upgrades as eligible).",
-        "Fragmentation: retain reliable damage supports; test Concentrated Area for single target.",
-        "Keep Shard Scavenger and Freezing Mark if they improve the freeze/reload loop. Use Frost Bomb on tough targets."
+        "Permafrost: keep Cold Attunement only for physical/cold-oriented weapon; upgrade Elemental Armament I to II when eligible and spare higher-tier support exists. Add Freeze if freeze buildup is limiting; add Ice Bite I/II once reliable freezes justify it.",
+        "Never use Elemental Focus or Elemental Conflux on Permafrost: they prevent ailments. Do not waste gems chasing removed Projectile Acceleration III.",
+        "Fragmentation: retain Elemental Armament and Concentrated Area if useful. Cold Attunement or Deliberation are later candidates; prioritize the actual boss explosion, not tooltip alone.",
+        "Double Barrel I/II/III: optional testing only, not a required cut. Compare shots landed during a boss freeze against reload penalties and a direct damage support.",
+        "Use Shard Scavenger and Freezing Mark if eligible; Herald of Ice for clearing if Spirit allows."
       ],
       "stats": [
         "Sustained boss damage, freeze buildup, reload speed.",
@@ -122,9 +128,10 @@
     {
       "title": "Act 4 / later campaign | Levels 45–65+",
       "skills": [
-        "Retain freeze-and-shatter rotation; upgrade Permafrost and Fragmentation first.",
-        "Use Herald of Ice for clear, Frost Bomb and Freezing Mark for difficult enemies when useful.",
-        "If mana or freeze buildup fails, fix sustain / damage before adding more supports."
+        "Upgrade Permafrost and Fragmentation skill gem levels first. Reuse working supports; do not spend scarce gems merely to replace a functional link.",
+        "Permafrost: damage supports + Freeze if needed + Ice Bite once consistent freezes. Fragmentation: reliable elemental/area damage; test optional alternatives one at a time.",
+        "Herald of Ice: optional Magnified Area when a spare support is available. Utility skills can remain unlinked.",
+        "If mana or freeze buildup fails, fix sustain/weapon damage before adding more supports. Never use ailment-preventing supports on the freeze generator."
       ],
       "stats": [
         "Aim for 75% elemental resistances by maps; life on gear.",
@@ -151,9 +158,9 @@
     {
       "title": "Early maps | Level 65+ — Witchhunter scaling",
       "skills": [
-        "Keep proven Permafrost / Fragmentation setup; refine supports using actual clear and boss tests.",
-        "Use shared crossbow across weapon sets where it works; maintain freeze and mana sustain.",
-        "Sorcery Ward is a later gear-dependent respec option, not required for early maps."
+        "Keep proven freeze/shatter links. Optional Fragmentation tests: Double Barrel (especially III if available), Cold Attunement on suitable weapons, Deliberation, Elemental Focus only on the payoff skill if the in-game socket permits and the freeze-consumption interaction remains intact.",
+        "Do not cut or replace an expensive support until the in-game description and actual performance justify it. Compare freeze time, shatters per freeze, mana and total boss kill time.",
+        "Sorcery Ward remains a later gear-dependent option. Exact optimal five-link setup is not yet established."
       ],
       "stats": [
         "Capped elemental resistances, adequate life, armour/evasion and sustain.",
